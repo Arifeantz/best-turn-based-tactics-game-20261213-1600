@@ -1,0 +1,38 @@
+/* The Glasshouse Wardens — page shell. The game itself is canvas-drawn. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d2b26; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background:
+    radial-gradient(1100px 620px at 50% 18%, #1d5c4c 0%, #123c33 55%, #0a2620 100%);
+}
+#stage { position: relative; line-height: 0; }
+canvas#board {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #c9a24d, 0 0 0 6px #173f35;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 520px;
+  margin: 0;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: rgba(10, 38, 32, 0.92);
+  color: #eaf6ee;
+  font-size: 17px;
+  line-height: 1.45;
+  text-align: center;
+  z-index: -1;
+}
